@@ -1,0 +1,45 @@
+{
+  "purpose": "final supplementary test of a selected exploratory branch; no further tuning",
+  "primary": "week_target",
+  "controls": [
+    "base",
+    "recent_target",
+    "fixed_quarter"
+  ],
+  "primary_delay": 24,
+  "secondary_delay": 0,
+  "seed": 2025,
+  "templates": [
+    "T2-17",
+    "T2-18",
+    "T2-19",
+    "T2-20",
+    "T2-21",
+    "T2-22",
+    "T2-23",
+    "T2-24"
+  ],
+  "origins": "all val for fitting, all test for evaluation, sliding forecasts",
+  "context": {
+    "week_target": 168,
+    "recent_target": 96,
+    "base": 96,
+    "fixed_quarter": 168
+  },
+  "step_hours": 1,
+  "contrast": "week_target and fixed_quarter both use clipped (mean96 - mean168). fixed_quarter subtracts one quarter of difference, learned slope regresses mean residual on standardized difference. recent_target uses mean24-mean96.",
+  "ridge": 1,
+  "primary_horizons": [
+    96,
+    336
+  ],
+  "secondary_horizons": [
+    192,
+    720
+  ],
+  "min_primary_macro_gain_pct": 0.5,
+  "min_primary_task_wins": 3,
+  "require_both_datasets_positive": true,
+  "clean_min_gain_pct": -0.2,
+  "report_even_if_negative": true
+}

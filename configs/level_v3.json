@@ -1,0 +1,28 @@
+{
+  "name": "v3-trailing-week",
+  "anchor_days": 7,
+  "samples_per_day": {
+    "ETTh1": 24,
+    "ETTh2": 24,
+    "Weather": 144,
+    "DO425012": 96
+  },
+  "reference": "mean from t-P through t-d_j-1, P=7 days; target d=0",
+  "short": "mean of visible prefix of last 96 samples",
+  "calibration": "val labels only",
+  "ridge": 1,
+  "scale": "RMS at delay zero, no centering, clip to [-3,3]",
+  "arms": [
+    "base",
+    "within96",
+    "week_target",
+    "week_visible",
+    "week_age",
+    "week_intercept"
+  ],
+  "candidate": "week_visible",
+  "primary_delay": 24,
+  "selection_set": "development only",
+  "holdout": "ETTh1 and ETTh2 [14400,17420)",
+  "same_scope_as_v2": false
+}

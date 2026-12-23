@@ -1,0 +1,16 @@
+{
+  "name": "v4-support",
+  "lookback": 96,
+  "source": "ridge/visible or ridge/age",
+  "weight": "1/(1+z_target^2) with unclipped standardized target window mean from clean calibration",
+  "fallback": "offset",
+  "candidate": "support_visible",
+  "controls": [
+    "base",
+    "support_target",
+    "support_age",
+    "support_zero",
+    "half_visible"
+  ],
+  "selection": "development, strict lookback. Freeze before holdout, report all versions even if negative."
+}

@@ -1,0 +1,5 @@
+# Keep byte-exact source hashes for the archived experiments.
+* -text
+*.png binary
+*.sh text eol=lf
+*.md text eol=lf

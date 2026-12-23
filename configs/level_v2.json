@@ -1,0 +1,75 @@
+{
+  "status": "authorized_experiment",
+  "version": "level-v2",
+  "features": "MS",
+  "lookback": 96,
+  "horizons": [
+    96,
+    336
+  ],
+  "seeds": [
+    2025,
+    2026,
+    2027
+  ],
+  "development_datasets": [
+    "ETTh1",
+    "DO425012",
+    "Weather"
+  ],
+  "confirmation_datasets": [
+    "ETTh1",
+    "ETTh2"
+  ],
+  "confirmation_label_range_zero_based": [
+    14400,
+    17420
+  ],
+  "new_backbone_templates": {
+    "ETTh2": {
+      "96": "T2-05",
+      "336": "T2-07"
+    }
+  },
+  "calibration_labels": "original validation only, after freezing the base model",
+  "calibration_delays": [
+    0,
+    12,
+    24,
+    48
+  ],
+  "delay_mass": [
+    0.25,
+    0.25,
+    0.25,
+    0.25
+  ],
+  "mask_fraction": 0.5,
+  "mask_namespace": "level-v2/{split}/{dataset}",
+  "mask_origin": "absolute first forecast row, zero-based",
+  "arms": [
+    "base",
+    "offset",
+    "target",
+    "visible",
+    "age"
+  ],
+  "primary_arm": "age",
+  "feature_scale": "mean and population SD of window means at d=0 on calibration origins",
+  "sd_floor": 0.000001,
+  "clip_z": 3,
+  "age_divisor": 48,
+  "ridge_lambda": 1,
+  "penalize_intercept": true,
+  "ridge_loss": "mean squared horizon-average residual, average over origins and delays",
+  "primary_delay": 24,
+  "metric": "MSE",
+  "primary_baseline": "base",
+  "clean_max_macro_degradation_pct": 0.2,
+  "minimum_macro_gain_pct": 0.5,
+  "minimum_positive_tasks": 3,
+  "confirmation_tasks": 4,
+  "minimum_dataset_macro_gain_pct_exclusive": 0,
+  "output_namespace": "runs_level_v2",
+  "execute_by_default": false
+}

@@ -1,0 +1,115 @@
+{
+  "commit": "8398e656e945da84a79e8b2f64af8f3f68842e19",
+  "files": {
+    "papers/XLinear-AAAI2026.pdf": {
+      "bytes": 718837,
+      "sha256": "0c092bda5acb441009bab8b62b091edd256a5ca8492df963378cd8ae3f69c9bb",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/download/39121/43083"
+    },
+    "papers/XLinear-arXiv-2601.09237.pdf": {
+      "bytes": 854083,
+      "sha256": "95ff95092e0033a58e775a2812423e74bb9ad575e2a87cd7027ab9eec34e88f7",
+      "url": "https://arxiv.org/pdf/2601.09237"
+    },
+    "upstream/XLinear-8398e65.zip": {
+      "bytes": 4007135,
+      "sha256": "b8324033b28138f2668d30c3fdb63a5f7e09edfb4d850f30f1b7cf6019605b91",
+      "url": "https://codeload.github.com/Zaiwen/XLinear/zip/8398e656e945da84a79e8b2f64af8f3f68842e19"
+    },
+    "dataset/DE/DE.original.csv": {
+      "bytes": 2412208,
+      "sha256": "e421cf4eb160cecfec6c7c8222e7168b3c751d0dd6771ba21401784f3f2a4565",
+      "url": "https://zenodo.org/records/4624805/files/DE.csv"
+    },
+    "dataset/ETTh1.csv": {
+      "bytes": 2589657,
+      "sha256": "f18de3ad269cef59bb07b5438d79bb3042d3be49bdeecf01c1cd6d29695ee066",
+      "url": "https://huggingface.co/datasets/thuml/Time-Series-Library/resolve/main/ETT-small/ETTh1.csv",
+      "dataset": "ETTh1"
+    },
+    "dataset/ETTh2.csv": {
+      "bytes": 2417960,
+      "sha256": "a3dc2c597b9218c7ce1cd55eb77b283fd459a1d09d753063f944967dd6b9218b",
+      "url": "https://huggingface.co/datasets/thuml/Time-Series-Library/resolve/main/ETT-small/ETTh2.csv",
+      "dataset": "ETTh2"
+    },
+    "dataset/ETTm1.csv": {
+      "bytes": 10360719,
+      "sha256": "6ce1759b1a18e3328421d5d75fadcb316c449fcd7cec32820c8dafda71986c9e",
+      "url": "https://huggingface.co/datasets/thuml/Time-Series-Library/resolve/main/ETT-small/ETTm1.csv",
+      "dataset": "ETTm1"
+    },
+    "dataset/ETTm2.csv": {
+      "bytes": 9677236,
+      "sha256": "db973ca252c6410a30d0469b13d696cf919648d0f3fd588c60f03fdbdbadd1fd",
+      "url": "https://huggingface.co/datasets/thuml/Time-Series-Library/resolve/main/ETT-small/ETTm2.csv",
+      "dataset": "ETTm2"
+    },
+    "dataset/electricity.csv": {
+      "bytes": 95581762,
+      "sha256": "7e45845d54c5219bad0ae6bc1b5316cf8ff9cead5d33fa998a5a51c2e4a497ad",
+      "url": "https://huggingface.co/datasets/thuml/Time-Series-Library/resolve/main/electricity/electricity.csv",
+      "dataset": "Electricity"
+    },
+    "dataset/traffic.csv": {
+      "bytes": 136478119,
+      "sha256": "cb06463d56fa17d87f47027cd9389ceae82a69eddee51cdb61480e120dab0b16",
+      "url": "https://huggingface.co/datasets/thuml/Time-Series-Library/resolve/main/traffic/traffic.csv",
+      "dataset": "Traffic"
+    },
+    "dataset/weather.csv": {
+      "bytes": 7235425,
+      "sha256": "34ee981d07313e51da2a50bb600072c8ae4a69cb4b0651f4cb93a069d7a2ba63",
+      "url": "https://huggingface.co/datasets/thuml/Time-Series-Library/resolve/main/weather/weather.csv",
+      "dataset": "Weather"
+    },
+    "dataset/crop/crop.csv": {
+      "bytes": 599277,
+      "sha256": "0f41d72ed938a7d128cb907826cfde0a970643f64e6acad8f9ef5abbb8c92422",
+      "copy_from": "upstream/XLinear/DataSets/crop/crop.csv",
+      "dataset": "Crop"
+    },
+    "dataset/environment/do_409215.csv": {
+      "bytes": 6336454,
+      "sha256": "5b640f7d38e7b4a9a1804e77d0fe17514704e85bafda4fe5d83d9345301d2954",
+      "copy_from": "upstream/XLinear/DataSets/environment/do_409215.csv",
+      "dataset": "DO409215"
+    },
+    "dataset/environment/do_425012.csv": {
+      "bytes": 4756860,
+      "sha256": "2d2cf4bc6f406cc1281156bfe08b08c29a6842cd7fc330901b2d73d947b26406",
+      "copy_from": "upstream/XLinear/DataSets/environment/do_425012.csv",
+      "dataset": "DO425012"
+    },
+    "dataset/PEMS/PEMS03.npz": {
+      "bytes": 15800415,
+      "sha256": "34859517425eded66a0014db63de54b95d0428c38890741a1710ed4d3b043de8",
+      "url": "https://huggingface.co/datasets/dunzane/time-series-dataset/resolve/main/LSF/PEMS/PEMS03.npz",
+      "dataset": "PEMS03"
+    },
+    "dataset/PEMS/PEMS04.npz": {
+      "bytes": 32956284,
+      "sha256": "95a3c9b720fffdb85f0330d09bfab41b0b3cad0ca86c0d7d5f3accacb4ac999a",
+      "url": "https://huggingface.co/datasets/dunzane/time-series-dataset/resolve/main/LSF/PEMS/PEMS04.npz",
+      "dataset": "PEMS04"
+    },
+    "dataset/PEMS/PEMS07.npz": {
+      "bytes": 43705518,
+      "sha256": "a07887e610aa986276209bc9384d14ed7858fdcad1ded67f53dca19eb828600b",
+      "url": "https://huggingface.co/datasets/dunzane/time-series-dataset/resolve/main/LSF/PEMS/PEMS07.npz",
+      "dataset": "PEMS07"
+    },
+    "dataset/PEMS/PEMS08.npz": {
+      "bytes": 18525419,
+      "sha256": "e1d03ce74e9fb79149e6e7c37c680214822c4a285baa2f42278cacabcd25c075",
+      "url": "https://huggingface.co/datasets/dunzane/time-series-dataset/resolve/main/LSF/PEMS/PEMS08.npz",
+      "dataset": "PEMS08"
+    },
+    "dataset/DE/DE.csv": {
+      "bytes": 2412212,
+      "sha256": "d94636c48ba87d9e24c82f166294433c84532e75fa321df7d61b629350a80389",
+      "transformation": "de-column-order-v1",
+      "dataset": "DE"
+    }
+  }
+}

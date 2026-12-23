@@ -1,0 +1,31 @@
+{
+  "status": "exploratory_transfer_locked_before_execution",
+  "primary": "support_zero",
+  "secondary": [
+    "support_zero_target",
+    "visible",
+    "week_target",
+    "base"
+  ],
+  "context_steps": 96,
+  "extra_week_steps": 672,
+  "calibration": "Original validation segment, sequential, retain last batch. No tuning.",
+  "templates": [
+    "T2-09",
+    "T2-11",
+    "T2-13",
+    "T2-15",
+    "T3-05",
+    "T3-07"
+  ],
+  "seed": 2025,
+  "evaluation": "ETTm1 and ETTm2 rows [57600,69680), DO409215 old test, all valid origins",
+  "caution": "Quarter-hour ETT covers same sites and calendar period as hourly confirmation. DO409215 official reference already evaluated. Transfer is supplementary and not fully independent.",
+  "share_masks": true,
+  "delay": 24,
+  "macro_gain_min_pct": 0.5,
+  "positive_tasks_min": 4,
+  "require_positive_dataset_means": true,
+  "clean_gain_min_pct": -0.2,
+  "exclude_further_tuning": true
+}

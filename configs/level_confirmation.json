@@ -1,0 +1,38 @@
+{
+  "status": "prespecified_before_ett_tail",
+  "original_primary": "ridge/age",
+  "revised_candidate": "blend/blend",
+  "primary_reference": "matched frozen XLinear (base)",
+  "why": "V2 age over-corrected ETTh1, V3 used extra history, V4 support_visible still lost on ETTh1/96. Equal-weight supported target and visible corrections improved all six development task means with the same 96-step context.",
+  "selection_note": "V2 was specified before the new runs. V3 to V5 were proposed after viewing development scores. Report every arm, no reselection after unsealing.",
+  "alternative_versions": [
+    "ridge",
+    "local",
+    "support",
+    "blend"
+  ],
+  "holdout": [
+    "ETTh1",
+    "ETTh2"
+  ],
+  "target_rows": [
+    14400,
+    17420
+  ],
+  "seeds": [
+    2025,
+    2026,
+    2027
+  ],
+  "horizons": [
+    96,
+    336
+  ],
+  "primary_delay": 24,
+  "macro_unit": "average the three paired seed gains per dataset and horizon, then average four task means",
+  "min_gain_pct": 0.5,
+  "min_strictly_positive_tasks": 3,
+  "require_each_dataset_positive": true,
+  "clean_min_gain_pct": -0.2,
+  "stop_after_confirmation": true
+}
